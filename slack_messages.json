@@ -1,0 +1,58 @@
+[
+  {
+    "channel": "eng-support",
+    "user": "U_maya",
+    "ts": "1795536300.0",
+    "text": "Seeing a bunch of tickets about tab completion freezing on huge files. Is this a 1.4.2 regression?",
+    "permalink": "https://example.slack.com/archives/C01AB/p1"
+  },
+  {
+    "channel": "eng-support",
+    "user": "U_ben",
+    "ts": "1795707000.0",
+    "text": "Codebase indexing stuck at 99% again for another enterprise customer. That is the third this week.",
+    "permalink": "https://example.slack.com/archives/C01AB/p2"
+  },
+  {
+    "channel": "dogfooding",
+    "user": "U_lena",
+    "ts": "1795612200.0",
+    "text": "The agent applied my edit to the wrong package in the monorepo and I had to git checkout to recover. Anyone else seen this?",
+    "permalink": "https://example.slack.com/archives/C02CD/p3"
+  },
+  {
+    "channel": "dogfooding",
+    "user": "U_sam",
+    "ts": "1795598400.0",
+    "text": "Chat history is gone after sleep and wake. Anyone else lose a conversation?",
+    "permalink": "https://example.slack.com/archives/C02CD/p4"
+  },
+  {
+    "channel": "eng-support",
+    "user": "U_ravi",
+    "ts": "1795768200.0",
+    "text": "Extension host crashes on startup after 1.4.2 on Windows. Repro'd on my machine, app won't launch.",
+    "permalink": "https://example.slack.com/archives/C01AB/p5"
+  },
+  {
+    "channel": "dogfooding",
+    "user": "U_kim",
+    "ts": "1795694400.0",
+    "text": "Terminal ANSI colors are garbled in Windows PowerShell on 1.4.0.",
+    "permalink": "https://example.slack.com/archives/C02CD/p6"
+  },
+  {
+    "channel": "design-feedback",
+    "user": "U_tess",
+    "ts": "1795862700.0",
+    "text": "Diff view red and green contrast is poor in the dark theme.",
+    "permalink": "https://example.slack.com/archives/C03EF/p7"
+  },
+  {
+    "channel": "eng-support",
+    "user": "U_omar",
+    "ts": "1795875300.0",
+    "text": "SSH remote: agent mode hangs on Thinking after reconnect. Reproducible on 1.4.2 with Linux hosts.",
+    "permalink": "https://example.slack.com/archives/C01AB/p8"
+  }
+]
