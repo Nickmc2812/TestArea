@@ -1,0 +1,17 @@
+[
+  {"name": "severity:P0", "color": "b60205", "description": "Critical: hotfix today"},
+  {"name": "severity:P1", "color": "d93f0b", "description": "High: next patch release"},
+  {"name": "severity:P2", "color": "fbca04", "description": "Medium: this sprint"},
+  {"name": "severity:P3", "color": "0e8a16", "description": "Low: backlog"},
+  {"name": "needs-triage", "color": "ededed", "description": "Awaiting triage review"},
+  {"name": "source:zendesk", "color": "5319e7", "description": "Originated in Zendesk"},
+  {"name": "source:slack", "color": "1d76db", "description": "Originated in Slack"},
+  {"name": "component:completion", "color": "c5def5", "description": ""},
+  {"name": "component:chat", "color": "c5def5", "description": ""},
+  {"name": "component:agent", "color": "c5def5", "description": ""},
+  {"name": "component:indexing", "color": "c5def5", "description": ""},
+  {"name": "component:terminal", "color": "c5def5", "description": ""},
+  {"name": "component:startup", "color": "c5def5", "description": ""},
+  {"name": "component:diff-ui", "color": "c5def5", "description": ""},
+  {"name": "component:remote", "color": "c5def5", "description": ""}
+]

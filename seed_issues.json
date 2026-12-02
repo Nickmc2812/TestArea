@@ -1,0 +1,82 @@
+[
+  {
+    "title": "[agent] Agent edits applied to wrong package in monorepo",
+    "body": "## Summary\nThe agent applied its changes to the wrong package in our monorepo and overwrote existing code. We caught it in review but it is scary.\n\n## Triage snapshot\n| Field | Value |\n|---|---|\n| Severity | **P0** |\n| Component | `agent` |\n| Platform | Linux |\n| App version | 1.4.1 |\n| Data loss risk | Yes |\n| Signals | 2 |\n| Customer tiers | enterprise, internal |\n\n## Source signals\n- **zendesk** [48251](https://example.zendesk.com/agent/tickets/48251) \u2014 Sofia Lindqvist (Fjord Payments) (enterprise)\n- **slack** [dogfooding:1795612200.0](https://example.slack.com/archives/C02CD/p3) \u2014 U_lena (internal)\n\n---\n_Created by `triage_intake` \u2014 sample/demo data, not real customer reports._\n",
+    "labels": [
+      "severity:P0",
+      "component:agent",
+      "source:zendesk",
+      "needs-triage"
+    ]
+  },
+  {
+    "title": "[startup] App won't launch after update to 1.4.2",
+    "body": "## Summary\nAfter the update to 1.4.2 the app won't launch at all. The extension host crashes on startup. Entire team of 40 blocked.\n\n## Triage snapshot\n| Field | Value |\n|---|---|\n| Severity | **P0** |\n| Component | `startup` |\n| Platform | Windows |\n| App version | 1.4.2 |\n| Data loss risk | No |\n| Signals | 2 |\n| Customer tiers | enterprise, internal |\n\n## Source signals\n- **zendesk** [48290](https://example.zendesk.com/agent/tickets/48290) \u2014 Grace Okafor (Meridian Bank) (enterprise)\n- **slack** [eng-support:1795768200.0](https://example.slack.com/archives/C01AB/p5) \u2014 U_ravi (internal)\n\n---\n_Created by `triage_intake` \u2014 sample/demo data, not real customer reports._\n",
+    "labels": [
+      "severity:P0",
+      "component:startup",
+      "source:zendesk",
+      "needs-triage"
+    ]
+  },
+  {
+    "title": "[completion] Editor freezes when accepting tab completion in large file",
+    "body": "## Summary\nSince updating to 1.4.2 the editor freezes for 10-15 seconds every time I accept a tab completion in files over 5,000 lines. Happens on my Mac across the whole team.\n\n## Triage snapshot\n| Field | Value |\n|---|---|\n| Severity | **P1** |\n| Component | `completion` |\n| Platform | macOS |\n| App version | 1.4.2 |\n| Data loss risk | No |\n| Signals | 3 |\n| Customer tiers | enterprise, internal, pro |\n\n## Source signals\n- **zendesk** [48213](https://example.zendesk.com/agent/tickets/48213) \u2014 Dana Whitfield (Northwind Logistics) (enterprise)\n- **zendesk** [48230](https://example.zendesk.com/agent/tickets/48230) \u2014 Priya Raman (Lumen Health) (pro)\n- **slack** [eng-support:1795536300.0](https://example.slack.com/archives/C01AB/p1) \u2014 U_maya (internal)\n\n---\n_Created by `triage_intake` \u2014 sample/demo data, not real customer reports._\n",
+    "labels": [
+      "severity:P1",
+      "component:completion",
+      "source:zendesk",
+      "needs-triage"
+    ]
+  },
+  {
+    "title": "[chat] Chat lost my whole conversation after laptop woke from sleep",
+    "body": "## Summary\nI lost my entire chat conversation, three hours of context, after my laptop woke from sleep. History is gone and I can't recover it.\n\n## Triage snapshot\n| Field | Value |\n|---|---|\n| Severity | **P1** |\n| Component | `chat` |\n| Platform | macOS |\n| App version | 1.4.2 |\n| Data loss risk | Yes |\n| Signals | 2 |\n| Customer tiers | business, internal |\n\n## Source signals\n- **zendesk** [48244](https://example.zendesk.com/agent/tickets/48244) \u2014 Marcus Oyelaran (Brightside Apps) (business)\n- **slack** [dogfooding:1795598400.0](https://example.slack.com/archives/C02CD/p4) \u2014 U_sam (internal)\n\n---\n_Created by `triage_intake` \u2014 sample/demo data, not real customer reports._\n",
+    "labels": [
+      "severity:P1",
+      "component:chat",
+      "source:zendesk",
+      "needs-triage"
+    ]
+  },
+  {
+    "title": "[indexing] Codebase indexing stuck at 99%",
+    "body": "## Summary\nIndexing has been stuck at 99% for two days on our repo. Search and codebase questions return stale results. 1.4.2 on Windows.\n\n## Triage snapshot\n| Field | Value |\n|---|---|\n| Severity | **P2** |\n| Component | `indexing` |\n| Platform | Windows |\n| App version | 1.4.2 |\n| Data loss risk | No |\n| Signals | 2 |\n| Customer tiers | internal, pro |\n\n## Source signals\n- **zendesk** [48260](https://example.zendesk.com/agent/tickets/48260) \u2014 Tomasz Nowak (Orbit Robotics) (pro)\n- **slack** [eng-support:1795707000.0](https://example.slack.com/archives/C01AB/p2) \u2014 U_ben (internal)\n\n---\n_Created by `triage_intake` \u2014 sample/demo data, not real customer reports._\n",
+    "labels": [
+      "severity:P2",
+      "component:indexing",
+      "source:zendesk",
+      "needs-triage"
+    ]
+  },
+  {
+    "title": "[remote] SSH remote: agent mode hangs on Thinking after reconnect.",
+    "body": "## Summary\nSSH remote: agent mode hangs on Thinking after reconnect. Reproducible on 1.4.2 with Linux hosts.\n\n## Triage snapshot\n| Field | Value |\n|---|---|\n| Severity | **P2** |\n| Component | `remote` |\n| Platform | Linux |\n| App version | 1.4.2 |\n| Data loss risk | No |\n| Signals | 1 |\n| Customer tiers | internal |\n\n## Source signals\n- **slack** [eng-support:1795875300.0](https://example.slack.com/archives/C01AB/p8) \u2014 U_omar (internal)\n\n---\n_Created by `triage_intake` \u2014 sample/demo data, not real customer reports._\n",
+    "labels": [
+      "severity:P2",
+      "component:remote",
+      "source:slack",
+      "needs-triage"
+    ]
+  },
+  {
+    "title": "[terminal] Terminal ANSI colors are garbled in Windows PowerShell on 1.4.0.",
+    "body": "## Summary\nTerminal ANSI colors are garbled in Windows PowerShell on 1.4.0.\n\n## Triage snapshot\n| Field | Value |\n|---|---|\n| Severity | **P3** |\n| Component | `terminal` |\n| Platform | Windows |\n| App version | 1.4.0 |\n| Data loss risk | No |\n| Signals | 2 |\n| Customer tiers | free, internal |\n\n## Source signals\n- **slack** [dogfooding:1795694400.0](https://example.slack.com/archives/C02CD/p6) \u2014 U_kim (internal)\n- **zendesk** [48277](https://example.zendesk.com/agent/tickets/48277) \u2014 Alex Chen (indie developer) (free)\n\n---\n_Created by `triage_intake` \u2014 sample/demo data, not real customer reports._\n",
+    "labels": [
+      "severity:P3",
+      "component:terminal",
+      "source:slack",
+      "needs-triage"
+    ]
+  },
+  {
+    "title": "[diff-ui] Dark theme diff colors hard to read",
+    "body": "## Summary\nThe red and green in the diff view have poor contrast with the dark theme. Would love a fix. macOS 1.4.2.\n\n## Triage snapshot\n| Field | Value |\n|---|---|\n| Severity | **P3** |\n| Component | `diff-ui` |\n| Platform | macOS |\n| App version | 1.4.2 |\n| Data loss risk | No |\n| Signals | 2 |\n| Customer tiers | free, internal |\n\n## Source signals\n- **zendesk** [48301](https://example.zendesk.com/agent/tickets/48301) \u2014 Jordan Reyes (hobbyist) (free)\n- **slack** [design-feedback:1795862700.0](https://example.slack.com/archives/C03EF/p7) \u2014 U_tess (internal)\n\n---\n_Created by `triage_intake` \u2014 sample/demo data, not real customer reports._\n",
+    "labels": [
+      "severity:P3",
+      "component:diff-ui",
+      "source:zendesk",
+      "needs-triage"
+    ]
+  }
+]
